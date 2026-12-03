@@ -1,5 +1,16 @@
 [
  {
+  "id": 66,
+  "url": "https://damilab.github.io/news/66/",
+  "title": "CLIP 퓨샷 이미지 분류 연구 Pattern Recognition 게재",
+  "date": "2026-12-03",
+  "cover": "/images/news/pr2026/semobridge-fig2.webp",
+  "excerpt": "Christoph Timmermann(졸업생)·이현세 학생과 이우진 교수가 참여한 SeMoBridge 논문이 Pattern Recognition(JCR 상위 6.78%)에 게재되었습니다. CLIP 퓨샷 이미지 분류에서 이미지끼리의 비교가 흔들리는 문제를 닫힌 형태의 투영 하나로 다루는 방법입니다.",
+  "cat": "paper",
+  "catLabel": "논문",
+  "fit": "contain"
+ },
+ {
   "id": 65,
   "url": "https://damilab.github.io/news/65/",
   "title": "AI 에이전트 보안 실험, TV조선 뉴스9 「CSI 소비자탐사대」 보도",
