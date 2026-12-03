@@ -236,7 +236,7 @@
     const linksFor = p => {
       if (Object.keys(p.links || {}).length) return Object.entries(p.links).map(([name, href]) => ({ name, href }));
       const card = [...document.querySelectorAll('.publication-item')].find(el => textOf(el.querySelector('h3')) === p.title);
-      return [...(card?.querySelectorAll('a') || [])].map(a => ({ name: textOf(a).replace(/[\[\]]/g, ''), href: a.href })).filter(x => /paper|doi/i.test(x.name));
+      return [...(card?.querySelectorAll('a') || [])].map(a => ({ name: textOf(a).replace(/[\[\]]/g, ''), href: a.href })).filter(x => /paper|doi|arxiv/i.test(x.name));
     };
     const imageFor = p => {
       const card = [...document.querySelectorAll('.publication-item')].find(el => textOf(el.querySelector('h3')) === p.title);
