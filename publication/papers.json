@@ -2,6 +2,36 @@
   "schema": 1,
   "papers": [
     {
+      "title": "SeMoBridge: A Semantic Modality Bridge for Intra-Modal Alignment in CLIP",
+      "date": "2026-12-03",
+      "venue": "Pattern Recognition",
+      "authors": [
+        "Christoph Timmermann",
+        "Hyunse Lee",
+        "Woojin Lee"
+      ],
+      "abstract": "While Contrastive Language-Image Pretraining (CLIP) excels at zero-shot tasks by aligning image and text embeddings, its performance in few-shot classification is hindered by a critical limitation: intra-modal misalignment. This issue, caused by a persistent modality gap and CLIP's exclusively inter-modal training objective, leaves the embedding spaces uncalibrated, making direct image-to-image comparisons unreliable. Existing methods attempt to address this by refining similarity logits or by computationally expensive per-sample optimization. To overcome these challenges, we introduce SeMoBridge, a lightweight yet powerful approach that directly addresses the misalignment. Our method maps images into the text modality, while keeping their semantic content intact through what we call a Semantic Modality Bridge. SeMoBridge is closed-form and can optionally be trained through multi-modal supervision, combining image and text-alignment losses to optimize the projection. Experiments show that the trained version, SeMoBridge-T, requires only a fraction of the training time while overall outperforming other methods, particularly in low-data scenarios (1, 2, and 4 shots). The code is available at github.com/christti98/semobridge.",
+      "keywords": [
+        "Vision-Language",
+        "CLIP",
+        "Few-Shot Learning",
+        "Modality Gap"
+      ],
+      "research_area": "core",
+      "subfield": "Transfer Learning",
+      "map_label": "Few-Shot CLIP Adaptation",
+      "image": "/images/publications/pr-semobridge-fig2.webp",
+      "links": {
+        "paper": "https://arxiv.org/abs/2509.26036",
+        "code": "https://github.com/christti98/semobridge"
+      },
+      "id": "semobridge-a-semantic-modality-bridge-for-intra-modal-alignment-in-clip",
+      "year": 2026,
+      "subfields": [
+        "Transfer Learning"
+      ]
+    },
+    {
       "title": "Dividing and Fair Sampling: Fair Video Interview Assessment with Multiple Sensitive Attributes via Wasserstein Distance",
       "date": "2026-10-19",
       "venue": "Engineering Applications of Artificial Intelligence",
