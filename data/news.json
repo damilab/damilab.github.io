@@ -1,5 +1,15 @@
 [
  {
+  "id": 67,
+  "url": "https://damilab.github.io/news/67/",
+  "title": "이윤석 학생, 제1회 첨단융합대학 학생 우수연구자상 최우수상 수상",
+  "date": "2026-12-09",
+  "cover": "/images/news/award2026/yunseok-ceremony.webp",
+  "excerpt": "이윤석 학생이 EMNLP 2026 Oral 논문을 대표 업적으로 제1회 첨단융합대학 학생 우수연구자상 최우수상을 받았습니다.",
+  "cat": "award",
+  "catLabel": "수상"
+ },
+ {
   "id": 66,
   "url": "https://damilab.github.io/news/66/",
   "title": "CLIP 퓨샷 이미지 분류 연구 Pattern Recognition 게재",
