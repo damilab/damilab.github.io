@@ -1,4 +1,14 @@
 [
+{
+ "id": 68,
+ "url": "https://damilab.github.io/news/68/",
+ "title": "ChainQABench 연구 ICLR 2027 Accept",
+ "date": "2026-12-17",
+ "cover": "/images/news/iclr2027/chainqabench-fig1.webp",
+ "excerpt": "두나무와의 산학협력 연구로 블록체인 데이터에 대한 근거 기반 질의응답 벤치마크 ChainQABench 를 만들고, LLM 11종이 어떤 형태의 근거를 받을 때 온체인 질문을 잘 푸는지 비교했습니다.",
+ "cat": "paper",
+ "catLabel": "논문"
+},
  {
   "id": 67,
   "url": "https://damilab.github.io/news/67/",

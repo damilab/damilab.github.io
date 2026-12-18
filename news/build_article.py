@@ -64,6 +64,15 @@ CSS = """<style>
   .newsart .na-track.is-findings{background:var(--find)}
   .newsart .na-track.is-conf{background:#0E7490}
   .newsart .na-date{font-size:12.5px;font-weight:700;color:var(--sub)}
+  .newsart .na-cbadge{background:#fff;color:#0b3b8c;border:1.5px solid #0b3b8c;font-size:12.5px;
+    font-weight:900;letter-spacing:.02em;padding:4px 11px;border-radius:999px}
+  .newsart .na-collab{display:flex;align-items:center;gap:20px;border:1.5px solid #c7d2fe;
+    background:#f5f7ff;border-radius:10px;padding:18px 22px;margin:0 0 26px}
+  .newsart .na-collab img{width:150px;height:auto;flex:none}
+  .newsart .na-collab b{display:block;font-size:15.5px;font-weight:900;color:var(--navy);margin-bottom:5px}
+  .newsart .na-collab p{margin:0 0 8px;font-size:14.5px;line-height:1.7;color:var(--ink)}
+  .newsart .na-collab a{font-size:13.5px;font-weight:800;color:var(--navy)}
+  @media (max-width:640px){.newsart .na-collab{flex-direction:column;align-items:flex-start;gap:12px}}
   .newsart .na-head h1{margin:0;font-size:clamp(26px,4vw,38px);font-weight:900;
     line-height:1.25;letter-spacing:-.035em;color:var(--ink)}
   .newsart .na-en{margin:14px 0 0;font-size:15px;line-height:1.55;font-weight:700;
@@ -209,12 +218,20 @@ def article_html(p):
         f'      <p>{e(p["tldr"])}</p>\n    </aside>')
     en_line = "" if hub else f'<p class="na-en">{e(p["title_en"])}</p>'
     track_badge = "" if hub else f'<span class="na-track is-{p["track"]}">{track}</span>'
+    c = p.get("collab")
+    if c:
+        track_badge += f'\n        <span class="na-cbadge">{e(c["badge"])}</span>'
+        tldr_box += ('\n\n    <aside class="na-collab">\n'
+                     f'      <img src="{c["logo"]}" alt="{e(c["name"])}" />\n'
+                     f'      <div><b>{e(c["title"])}</b><p>{e(c["text"])}</p>'
+                     f'<a href="{c["href"]}">{e(c["link"])} →</a></div>\n    </aside>')
     info_box = "" if hub else (
         '<div class="na-info">\n      <dl>\n'
         f'        <dt>논문</dt><dd>{e(p["title_en"])}</dd>\n'
         f'        <dt>저자</dt><dd>{e(p["authors"])}{note}</dd>\n'
         f'        <dt>학회</dt><dd>{vfull}</dd>\n'
         f'        <dt>트랙</dt><dd>{track}</dd>\n'
+        + (f'        <dt>협력</dt><dd>{e(p["collab"]["info"])}</dd>\n' if p.get('collab') else '') +
         f'        {links_row}\n'
         '      </dl>\n    </div>')
     return f"""{CSS}
