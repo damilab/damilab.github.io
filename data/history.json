@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-17",
+  "title": "ICLR 2027 논문 채택",
+  "sub": "ChainQABench: A Benchmark for Evidence-Grounded Question Answering over Blockchain Data (Poster)",
+  "meta": "",
+  "kind": "accept"
+ },
+ {
   "date": "2026-12-13",
   "title": "AAAI 2027 워크샵 논문 채택",
   "sub": "AutoFactory-Bench: Safety-Gated Evaluation of Coding Agents for PLC Control (AI4Factory@AAAI 2027)",
