@@ -202,7 +202,7 @@ def render_blocks(p):
 
 
 def article_html(p):
-    track = TRACK_LABEL[p["track"]]
+    track = TRACK_LABEL[p["track"]] if p.get("track") else ""
     note = (f'<span class="na-note">{e(p["authors_note"])}</span>'
             if p.get("authors_note") else "")
     date = p.get("date", DATE)
@@ -217,7 +217,7 @@ def article_html(p):
         '<aside class="na-tldr">\n      <b>TL;DR</b>\n'
         f'      <p>{e(p["tldr"])}</p>\n    </aside>')
     en_line = "" if hub else f'<p class="na-en">{e(p["title_en"])}</p>'
-    track_badge = "" if hub else f'<span class="na-track is-{p["track"]}">{track}</span>'
+    track_badge = "" if (hub or not track) else f'<span class="na-track is-{p["track"]}">{track}</span>'
     c = p.get("collab")
     if c:
         track_badge += f'\n        <span class="na-cbadge">{e(c["badge"])}</span>'
@@ -230,7 +230,7 @@ def article_html(p):
         f'        <dt>논문</dt><dd>{e(p["title_en"])}</dd>\n'
         f'        <dt>저자</dt><dd>{e(p["authors"])}{note}</dd>\n'
         f'        <dt>학회</dt><dd>{vfull}</dd>\n'
-        f'        <dt>트랙</dt><dd>{track}</dd>\n'
+        + (f'        <dt>트랙</dt><dd>{track}</dd>\n' if track else '')
         + (f'        <dt>협력</dt><dd>{e(p["collab"]["info"])}</dd>\n' if p.get('collab') else '') +
         f'        {links_row}\n'
         '      </dl>\n    </div>')

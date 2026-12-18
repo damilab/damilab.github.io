@@ -725,7 +725,7 @@ ICLR27_FULL = ("The 15th International Conference on Learning Representations "
                "(ICLR 2027)")
 
 PAPERS.append(dict(
-    id=68, slug="chainqabench", track="conf",
+    id=68, slug="chainqabench", track=None,
     fig_src="/images/news/iclr2027/chainqabench-fig1.webp",
     venue="ICLR 2027", venue_full=ICLR27_FULL, date="2026-12-17",
     head="블록체인 질문 앞에서 가장 강한 LLM 도 절반만 맞힌다",
