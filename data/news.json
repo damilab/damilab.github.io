@@ -1,5 +1,15 @@
 [
 {
+  "id": 69,
+  "url": "https://damilab.github.io/news/69/",
+  "title": "로봇 관제 AI Agent 보안 연구, 중기부 딥테크 챌린지 프로젝트 선정",
+  "date": "2026-12-21",
+  "cover": "/images/news/dcp2026/cover.webp",
+  "excerpt": "대규모 서비스 로봇 관제 시스템 공동연구가 중소벤처기업부 딥테크 챌린지 프로젝트에 선정되었습니다. DAMI Lab은 로봇 관제 AI Agent의 보안 기술을 개발합니다.",
+  "cat": "notice",
+  "catLabel": "공지"
+ },
+ {
  "id": 68,
  "url": "https://damilab.github.io/news/68/",
  "title": "ChainQABench 연구 ICLR 2027 Accept",

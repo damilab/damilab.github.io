@@ -13,6 +13,7 @@
 			<lastBuildDate>Mon, 19 Oct 2026 10:00:00 +0900</lastBuildDate>
 		
 			<atom:link href="https://damilab.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item><title>로봇 관제 AI Agent 보안 연구, 중기부 딥테크 챌린지 프로젝트 선정</title><link>https://damilab.github.io/news/69/</link><pubDate>Mon, 21 Dec 2026 10:00:00 +0900</pubDate><guid>https://damilab.github.io/news/69/</guid><description>대규모 서비스 로봇 관제 시스템 공동연구가 중소벤처기업부 딥테크 챌린지 프로젝트에 선정되었습니다. DAMI Lab은 로봇 관제 AI Agent의 보안 기술을 개발합니다.</description></item>
     <item><title>ChainQABench 연구 ICLR 2027 Accept</title><link>https://damilab.github.io/news/68/</link><pubDate>Thu, 17 Dec 2026 10:00:00 +0900</pubDate><guid>https://damilab.github.io/news/68/</guid><description>두나무와의 산학협력 연구로 블록체인 데이터에 대한 근거 기반 질의응답 벤치마크 ChainQABench 를 만들고, LLM 11종이 어떤 형태의 근거를 받을 때 온체인 질문을 잘 푸는지 비교했습니다.</description></item>
     <item><title>이윤석 학생, 제1회 첨단융합대학 학생 우수연구자상 최우수상 수상</title><link>https://damilab.github.io/news/67/</link><pubDate>Wed, 09 Dec 2026 10:00:00 +0900</pubDate><guid>https://damilab.github.io/news/67/</guid><description>이윤석 학생이 EMNLP 2026 Oral 논문을 대표 업적으로 제1회 첨단융합대학 학생 우수연구자상 최우수상을 받았습니다.</description></item>
     <item><title>CLIP 퓨샷 이미지 분류 연구 Pattern Recognition 게재</title><link>https://damilab.github.io/news/66/</link><pubDate>Thu, 03 Dec 2026 10:00:00 +0900</pubDate><guid>https://damilab.github.io/news/66/</guid><description>Christoph Timmermann(졸업생)·이현세 학생과 이우진 교수가 참여한 SeMoBridge 논문이 Pattern Recognition(JCR 상위 6.78%)에 게재되었습니다. CLIP 퓨샷 이미지 분류에서 이미지끼리의 비교가 흔들리는 문제를 닫힌 형태의 투영 하나로 다루는 방법입니다.</description></item>

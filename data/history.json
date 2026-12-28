@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-21",
+  "title": "중소벤처기업부 딥테크 챌린지 프로젝트(DCP) 선정",
+  "sub": "Agent2Agent 프로토콜 기반 대규모 서비스 로봇 관제 시스템 및 활용 기술 개발",
+  "meta": "중소기업기술정보진흥원 · 투·융자연계기술개발사업, 주관: 브이디로보틱스, 공동: KETI, 모빅셀, 동국대학교, 연구기간: 2026.12.01–2029.11.30",
+  "kind": "project"
+ },
+ {
   "date": "2026-12-17",
   "title": "두나무 공동연구 논문 ICLR 2027 채택",
   "sub": "ChainQABench: A Benchmark for Evidence-Grounded Question Answering over Blockchain Data",
